@@ -1,0 +1,9 @@
+{
+  "eventId": "evt-prioridad-inv-0001",
+  "tipoEvento": "PRIORIDAD_RENOMBRADA",
+  "fechaEvento": "2026-12-01T15:09:50Z",
+  "prioridadId": 1,
+  "nombreAnterior": "ALTA",
+  "nombreNuevo": "CRITICA$$$INVALIDA",
+  "nivel": 99
+}

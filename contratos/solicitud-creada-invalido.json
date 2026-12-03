@@ -1,0 +1,9 @@
+{
+  "eventId": "evt-sol-creada-inv-0001",
+  "tipoEvento": "SOLICITUD_CREADA",
+  "fechaEvento": "2026-12-01T14:59:50Z",
+  "solicitudId": 9001,
+  "categoriaId": 1,
+  "prioridad": "EXTREMA_NO_VALIDA",
+  "estadoInicial": "CREADA"
+}

@@ -1,0 +1,25 @@
+# Secretos y variables reales (NUNCA versionar)
+.env
+.env.local
+.env.production
+.env.*.local
+*.pem
+*.ppk
+*.key
+
+# Builds Java / Maven
+target/
+*.jar
+*.log
+logs/
+
+# Frontend Node / React
+node_modules/
+build/
+
+# IDEs y SO
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
